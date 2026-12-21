@@ -1,0 +1,22 @@
+{
+  "name": "id-photo-background-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "纯前端证件照抠像换底工具：红底 / 蓝底 / 白底 / 透明底，照片不出浏览器。",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "typecheck": "vue-tsc --noEmit",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "typescript": "~5.8.3",
+    "vite": "^7.1.0",
+    "vue-tsc": "^3.0.0"
+  }
+}
